@@ -1,18 +1,11 @@
 # 叶轶伦 · Yilun Ye
 
-我设计并制作 AI 产品、创作工具和互动体验，独立负责从最初构思到实现与持续迭代。
+我是一名独立开发者，也做产品设计。我喜欢把创作中反复遇到的小麻烦做成工具，比如把零散的想法整理成初稿，或让人能在不同版本之间自由尝试，随时回到喜欢的那一版。
 
-I design and build AI products, creative tools and interactive experiences, taking each project from its first idea through implementation and ongoing iteration.
+我关注 AI、创作工具和交互设计。从画出第一版界面到写代码、看人实际使用，都是我做产品的一部分。
 
-### 精选作品 · Selected work
+---
 
-| 项目 | 简介 |
-|---|---|
-| [**RAFT Generator**](https://github.com/ElliottYip/selected-projects/tree/main/projects/raft-generator) | 多模态创作与素材协作 · AI creative workspace |
-| [**Company OS**](https://github.com/ElliottYip/selected-projects/tree/main/projects/company-os) | 人员与 Agent 的企业协作 · Human–agent collaboration |
-| [**Raft Notes**](https://github.com/ElliottYip/selected-projects/tree/main/projects/raft-notes) | 移动端记录与 AI 整理 · Notes, voice and AI organization |
-| [**金势牌馆**](https://github.com/ElliottYip/selected-projects/tree/main/projects/jinshi-parlour) | 麻将策略与单人冒险 · A Mahjong-inspired strategy game |
+I’m Yilun, an independent developer and product designer. I build tools for the parts of creative work that tend to get messy, like turning scattered ideas into a first draft or trying a new direction without losing a version you love.
 
-[**浏览作品集 · Explore the projects →**](https://github.com/ElliottYip/selected-projects)
-
-[RAFT Generator](https://generator.raft.xin) · [Email](mailto:yilun.ye@bath.edu)
+My work brings together AI and interaction design. I sketch interfaces, write the code, and watch how people use what I’ve built to decide what to change next.
